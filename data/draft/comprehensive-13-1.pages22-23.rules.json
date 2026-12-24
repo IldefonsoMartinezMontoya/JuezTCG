@@ -1,0 +1,258 @@
+{
+  "documentId": "comprehensive-13-1",
+  "version": "13.1",
+  "rules": [
+    {
+      "number": "318.2d",
+      "pages": [
+        22
+      ],
+      "text": "Some effects and abilities put cards into in the <Shinobi> EX Area. This \ncan only be done if the number of cards in the <Shinobi> EX Area is less than \nthe number of spaces available. Cards that are revealed in the <Shinobi> EX \nArea are public, and are not entities."
+    },
+    {
+      "number": "318.3",
+      "pages": [
+        22
+      ],
+      "text": "<Possession> EX Area"
+    },
+    {
+      "number": "318.3a",
+      "pages": [
+        22
+      ],
+      "text": "The zone a player puts cards from the field in."
+    },
+    {
+      "number": "318.3b",
+      "pages": [
+        22
+      ],
+      "text": "A player gains a <Possession> EX Area via card effects at the start of the \ngame, and the number of spaces in the <Possession> EX Area is public and \nmanaged."
+    },
+    {
+      "number": "318.3c",
+      "pages": [
+        22
+      ],
+      "text": "If a player does not have a <Possession> EX Area at the start of the game, \nthat player cannot expand his <Possession> EX Area (1043)."
+    },
+    {
+      "number": "318.3d",
+      "pages": [
+        22
+      ],
+      "text": "Some effects and abilities put cards into in the <Possession> EX Area. \nThis can only be done if the number of cards in the <Possession> EX Area is \nless than the number of spaces available. Cards that are revealed in the \n<Possession> EX Area are public, and are not entities."
+    },
+    {
+      "number": "319.1",
+      "pages": [
+        22
+      ],
+      "text": "The zone a player gains via card effects and puts their EX Deck in."
+    },
+    {
+      "number": "319.2",
+      "pages": [
+        22
+      ],
+      "text": "Each player has their EX Deck, it is hidden and the order of the cards is not \nmanaged. The EX Deck is a hidden zone, but the player the zone belongs to can see \nall information of the cards in this zone."
+    },
+    {
+      "number": "319.3",
+      "pages": [
+        22
+      ],
+      "text": "If two or more cards would move from a deck to another zone, unless specified \notherwise, move the top card of the deck to that zone, then repeat it until the proper \nnumber of cards have been moved."
+    },
+    {
+      "number": "319.4",
+      "pages": [
+        22
+      ],
+      "text": "<Armament> EX Deck (Number)"
+    },
+    {
+      "number": "319.4a",
+      "pages": [
+        22
+      ],
+      "text": "A player begins the game with an <Armament> EX Deck with exactly \n(Number) Armament sub-rulers."
+    },
+    {
+      "number": "319.4b",
+      "pages": [
+        22
+      ],
+      "text": "A player cannot have more than one copy of any card in the <Armament> \nEX Deck."
+    },
+    {
+      "number": "319.4c",
+      "pages": [
+        22
+      ],
+      "text": "High Armament sub-rulers cannot be in the <Armament> EX Deck."
+    },
+    {
+      "number": "319.5",
+      "pages": [
+        22
+      ],
+      "text": "<Crew> EX Deck (Number)"
+    },
+    {
+      "number": "319.5a",
+      "pages": [
+        22
+      ],
+      "text": "A player begins the game with a <Crew> EX Deck with exactly (Number) \nresonators that do not share a name with cards in the deck or sideboard."
+    },
+    {
+      "number": "319.5a-1",
+      "pages": [
+        22
+      ],
+      "text": "A player cannot have Stranger (Resonator) card(s) and Alternative \ncard(s) in the <Crew> EX Deck."
+    },
+    {
+      "number": "319.5b",
+      "pages": [
+        22
+      ],
+      "text": "A player cannot have more than one copy of any card in the <Crew> EX \nDeck."
+    },
+    {
+      "number": "319.6",
+      "pages": [
+        22
+      ],
+      "text": "<Treasury> EX Deck (Number)"
+    },
+    {
+      "number": "319.6a",
+      "pages": [
+        22
+      ],
+      "text": "A player begins the game with a <Treasury> EX Deck with exactly \n(Number) Treasury Items."
+    },
+    {
+      "number": "319.6b",
+      "pages": [
+        22
+      ],
+      "text": "A player cannot have more than one copy of any card in the < Treasury> \nEX Deck."
+    },
+    {
+      "number": "320.1",
+      "pages": [
+        22
+      ],
+      "text": "The zone a player puts their extension rule card in."
+    },
+    {
+      "number": "320.2",
+      "pages": [
+        22
+      ],
+      "text": "Each player has their own extension rule area."
+    },
+    {
+      "number": "320.3",
+      "pages": [
+        22
+      ],
+      "text": "Each extension rule area is public."
+    },
+    {
+      "number": "320.4",
+      "pages": [
+        23
+      ],
+      "text": "During deck construction and setup, players can only have up to one card in their \nextension rule area."
+    },
+    {
+      "number": "321.1",
+      "pages": [
+        23
+      ],
+      "text": "Usually, cards move as specified in the abilities, effects or rules that move them \nfrom one area to another area. Exceptions to this rule are listed in the following rules:"
+    },
+    {
+      "number": "321.1a",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has ‘ruler’ as its printed card type would move to an area \nother than (graveyard/outside the game/ruler area) except by playing a \njudgment process or a Revolution Order process, it doesn't move."
+    },
+    {
+      "number": "321.1b",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has ‘J-ruler’ as its printed card type would move to an area \nother than (field/outside the game/ruler area), it doesn't move, unless that card \nis a J-ruler that was destroyed or affected by a rule process. Those cards follow \nthe rules of 1010.1. or 1205.6. instead, respectively.  \nExceptions to this rule (321.1b) are J-ruler token cards (which will move to the \nspecified area), ordered cards (which will move according to their printed card \ntype), and J-rulers with a Warden side (which, unless they are moving to an \narea other than the field, won’t move). \nExceptions to this rule (321.1b) are Contract J-rulers, ordered J-rulers, \ntranscended J-rulers, and J-rulers with [Reincarnation] that would move from \nthe field to a ruler area (which won’t move)."
+    },
+    {
+      "number": "321.1c",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"resonator\", \"addition\", or \"regalia\" as its printed card \ntype would move to (extension rule area/ruler area), it does not move."
+    },
+    {
+      "number": "321.1d",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"resonator\", \"addition\", or \"regalia\" as its printed card \ntype would move to a magic stone deck, it does not move. Exceptions to this \nrule are cards that, by some effect, are being treated as a magic stone or has \ngained the magic stone type. Those cards will move to the deck instead, with \nthe same placement specifications."
+    },
+    {
+      "number": "321.1e",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"chant\" as its printed card type would move to a \n(extension rule area/field/magic stone deck/ruler area), expel it instead."
+    },
+    {
+      "number": "321.1f",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"magic stone\" as its printed card type would move to a \n(chase area/EX area/EX deck/extension rule area/extra deck/order area/ruler \narea/rune area/standby area/stranger deck), it does not move."
+    },
+    {
+      "number": "321.1g",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"magic stone\" as its printed card type would move to a \ndeck, it does not move. Exceptions to this rule are cards that, by some effect, \nhave gained the \"resonator\", \"addition\", or \"regalia\" type. Those cards will \nmove to the magic stone deck instead, with the same placement specifications."
+    },
+    {
+      "number": "321.1h",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"magic stone\" as its printed card type would move to a \nhand, it does not move. Exceptions to this rule are cards that, by some effect, \nhave gained the \"resonator\", \"addition\", or \"regalia\" type. Those cards will \nmove to the top of the magic stone deck instead."
+    },
+    {
+      "number": "321.1i",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"Extension Rule\" as its printed card type would move to \nan area other than an (extension rule area/outside the game), it doesn't move."
+    },
+    {
+      "number": "321.1j",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"Sub-ruler\" as its printed card type would move to an \narea other than (outside the game/ruler area), it doesn’t move."
+    },
+    {
+      "number": "321.1k",
+      "pages": [
+        23
+      ],
+      "text": "If a card that has \"Warden\" as its printed card type would move from any \narea to the (extension rule area/field/magic stone deck), it does not move."
+    }
+  ]
+}

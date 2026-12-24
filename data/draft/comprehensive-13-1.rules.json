@@ -1,0 +1,232 @@
+{
+  "documentId": "comprehensive-13-1",
+  "version": "13.1",
+  "rules": [
+    {
+      "number": "101.1",
+      "pages": [
+        4
+      ],
+      "text": "This document is the description of the rules for Force of Will."
+    },
+    {
+      "number": "102.1",
+      "pages": [
+        4
+      ],
+      "text": "This game is played by two players."
+    },
+    {
+      "number": "103.1",
+      "pages": [
+        4
+      ],
+      "text": "During the game, players fulfilling the losing condition lose the game."
+    },
+    {
+      "number": "103.2",
+      "pages": [
+        4
+      ],
+      "text": "If a player loses the game and the other one hasn't, the player not losing the game \nwins."
+    },
+    {
+      "number": "103.3",
+      "pages": [
+        4
+      ],
+      "text": "If both players lose the game at the same time, the game ends in a draw."
+    },
+    {
+      "number": "103.4",
+      "pages": [
+        4
+      ],
+      "text": "During a game, players may concede the game and leave it. In this case, their \nopponent wins. Conceding the game is not replaced by any effects and no effects \nforce players to concede."
+    },
+    {
+      "number": "103.5",
+      "pages": [
+        4
+      ],
+      "text": "If an effect states a player wins the game, that player wins the game, even if any \nother player playing this game cannot lose the game."
+    },
+    {
+      "number": "104.1",
+      "pages": [
+        4
+      ],
+      "text": "If the comprehensive rules and text of a card are contradictory, the card text takes \nprecedence."
+    },
+    {
+      "number": "104.2",
+      "pages": [
+        4
+      ],
+      "text": "When a mandatory effect instructs you to do something, and part of it is \nimpossible to do, you do any other part of the effect that you can legally do.  \nWhen a mandatory effect instructs you to do something a number of times and you \ncannot do it fully, you still do it as many times as possible. If you would perform \nsomething zero or a negative number of times, you don't perform it at all"
+    },
+    {
+      "number": "104.3",
+      "pages": [
+        4
+      ],
+      "text": "When an optional effect instructs you to do something, and part of it is impossible \nto do, you don’t perform it at all. \nWhen an optional effect instructs you to do something a number of times and you \ncannot do it fully, you don’t perform it at all."
+    },
+    {
+      "number": "104.4",
+      "pages": [
+        4
+      ],
+      "text": "Some cards require you to choose values of X, Y or Z and perform an optional \neffect with X, Y or Z, then you can choose X, Y or Z = 0. \nEx. If a card has an alternative cost “You may choose and remove X [attribute] cards in your hand from \nthe game rather than pay this card’s cost”, you can choose X = 0 and remove 0 cards and fulfill the \nalternative cost"
+    },
+    {
+      "number": "104.5",
+      "pages": [
+        4
+      ],
+      "text": "If an effect resolved and the status of a card or a player change to the same status \nas before, it's not treated as \"becoming\" that status."
+    },
+    {
+      "number": "104.6",
+      "pages": [
+        4
+      ],
+      "text": "If a non-deck building rules effect prohibits doing something and another effect \ninstructs a player to do that, the prohibiting effect takes precedence. If it is an effect \nthat affects deck building rules, refer to (404)."
+    },
+    {
+      "number": "104.7",
+      "pages": [
+        4
+      ],
+      "text": "If an effect instructs you to choose a number, you need to choose an integer of 0 \nor higher."
+    },
+    {
+      "number": "104.8",
+      "pages": [
+        4,
+        5
+      ],
+      "text": "If a value becomes a different value, if the latter is greater than the former, the \nvalue is considered increased (if that value is life, it is considered as increasing life or \ngaining life) (if that value is maximum hand size and the new value is “no maximum \n \nhand size”, it is considered as increasing the hand size). If the latter is lesser, the \nvalue is considered decreased (if that value is life, it is considered as decreasing life \nor losing life). This rule includes if the value is set to a specific number, or if a value \nis swapped with another (1048)."
+    },
+    {
+      "number": "104.9",
+      "pages": [
+        5
+      ],
+      "text": "If a card text refers to (Number) for anything other than total cost without using \nthe term “(Number) or more”, then it refers to numbers that are equal to or greater \nthan (Number). If a card text refers to \"exactly (Number)\" for anything other than \ntotal cost, then it refers to numbers that are exactly equal to (Number). \nEx. The condition of \"if this card has two power counters on it\" of “Robo Maeda, Peak of \nTechnology” is fulfilled if there are two, three, four, five or more power counters on that card. \nEx. The condition \"if you control exactly five clues\" of “Regrouping at Zacky's” is fulfilled only if \nits controller has exactly five clues, no more, no less. \nExceptions to rule 104.9 are card texts referring to (Number) using the term \n\"combined number\" or specifying the exact value of X, Y or Z. If that happens, then it \nrefers to numbers that are exactly equal to (Number).  \nExceptions to rule 104.9 are card texts referring to \"(Number) or more\". If that \nhappens, then it refers to numbers that are equal to or greater than (Number).  \nExceptions to rule 104.9 are card texts referring to \"total cost (Number)\" or \"total cost \nof (Number) or more\". If that happens, \"Total cost (Number)\" refers to a total cost of \nexactly (Number), and \"total cost of (Number) or more\" refers to a total cost that is \nequal to or greater than (Number). \nEx. The condition of \"if the combined number of instances of «Mantra» J/rulers you control have is \n0\" of “Om, Song of the Six Beliefs” is fulfilled only if the combined number of instances of \n«Mantra» J/rulers their controller have is exactly 0. \nEx. “Goliath's Command: Destroy Point MQ-59” has the text \"Remove target spell with total cost \n2 from the game face down\". It can only target a spell with a total cost with exactly 2, no more, no \nless \nEx. The first activate ability of Staff of the Monkey God says that its controller can remove X \n[+100/+100] counters from it to put X [+100/+100] counters on target J/resonator, and if X is 3, its \ncontroller draws a card. As its controller is declaring a number for the X, they’re locking the effects \nto that number, so is not (number or more), but “equal to (number)”."
+    },
+    {
+      "number": "104.10",
+      "pages": [
+        5
+      ],
+      "text": "The symbol ‘∞’ (Infinity) means a number greater than any other number."
+    },
+    {
+      "number": "104.10a",
+      "pages": [
+        5
+      ],
+      "text": "When comparing a number and ‘∞’, treat ‘∞’ as the greater of the two."
+    },
+    {
+      "number": "104.10b",
+      "pages": [
+        5
+      ],
+      "text": "When comparing two ‘∞’ with each other, treat them as equal values."
+    },
+    {
+      "number": "104.10c",
+      "pages": [
+        5
+      ],
+      "text": "If a value of ‘∞’ would be increased or decreased, the new value is to be \ntreated as ‘∞’. If a value of ‘∞’ would be changed to a specified number, it is \nchanged to that specified number."
+    },
+    {
+      "number": "104.10d",
+      "pages": [
+        5
+      ],
+      "text": "When choosing a number, players cannot choose ‘∞’."
+    },
+    {
+      "number": "104.11",
+      "pages": [
+        5
+      ],
+      "text": "The most recently printed version of any card is considered correct and will \nsupersede all previously printed versions. Treat all previously printed versions of any \ncard as if they had all information of the most recently printed version of that card. If \nthe most recently printed version of any card is part of an alternative card, only the \ninformation of that part is used for previously printed versions of that card. Any errata \nare considered to replace or supplement the most recent printing of the card with the \nerrata, and the latest updates can be found in the Errata Section of the official website \nwww.fowtcg.com. Exceptions to this rule are Paradoxical cards (1310). A Paradoxical \ncard will not supersede any previously printed version of a card with the same name \nbut without the “Paradoxical” general type."
+    },
+    {
+      "number": "104.12",
+      "pages": [
+        5,
+        6
+      ],
+      "text": "If an ability or effect explicitly checks how many will has been paid to play a \nspell or ability by comparing the paid will to a number, and does not include the term \n\"actual cost\", it only checks the amount of will paid for the total cost, ignoring any \n \nadditional costs paid to play that spell or ability for this check. If it does include the \nterm \"actual cost\", it checks the amount of will paid for the actual cost of that spell or \nability. \nEx. If a player plays a spell awakened by paying two will, one for its total cost and one for its \n[Awakening] cost, then it can be targeted by a spell saying \"Target a spell that was played without \npaying more than one will.\", but not by a spell saying \"Target a spell that was played without paying \nmore than one will for its actual cost.\"."
+    },
+    {
+      "number": "104.13",
+      "pages": [
+        6
+      ],
+      "text": "If something refers to a spell using the wording “…that you/they would have to \npay (Number) [or more/less] will for…”, it refers to the potential actual cost of that \nspell in the current game state, excluding any “pay without cost” effects. The \npotential actual cost will include any kind of alternative cost, additional cost, cost \nincrease, and cost reduction whose conditions are fulfilled in the current game state. \nIf any of them depend on choices the controller could make or would have to make as \nthey play that spell, they can commit to make certain choices in advance, and are then \nforced to make those choices as they play that spell accordingly. \nEx. If an effect that says “Players cannot play any spell that they would have to pay two or more wills \nfor until the end of the next turn.” is active, player A cannot play a spell with total cost 1 if there is also \nan active effect that would add an additional cost of [1] or more to that spell, as the potential actual cost \nis 2 in this case. \nAlso, in the same situation, player B cannot play a spell with total cost 2, even if there is an active effect \nthat would make that player play the spell without paying its cost, as the potential actual cost is 2 in this \ncase. Although, they can play that spell if there is also an active effect that would reduce the cost to play \nthat spell by one will, as the potential actual cost is 1 in this case.\". \nAlso, in the same situation, player B can play a spell with a printed cost of [W][B] and the text \"You pay \n[B] rather than pay this card's cost if you chose only one option and don't control a wind J/ruler.\", but \nonly if they commit in advance to choosing only one option, and they don't control a wind J/ruler, and \nthen only choose one option as they play that spell \nEx. If an effect that says “Players cannot play any spell that they would have to pay three or more wills \nfor until the end of the next turn.” is active, player A can play a spell with a variable cost of [X] only if \nthey actually choose a value for [X] in a way that the potential actual cost of that spell is 2 or less."
+    },
+    {
+      "number": "105.1",
+      "pages": [
+        6
+      ],
+      "text": "Player: A person who plays the game. On each turn, the player who performs the \nturn is called the turn player, and the other players are called the non-turn players."
+    },
+    {
+      "number": "105.2",
+      "pages": [
+        6
+      ],
+      "text": "Owner: The owner of a card is the player who brings the card at the beginning of \nthe game. The owner of a token is the player who puts it into the field or Item Area."
+    },
+    {
+      "number": "105.3",
+      "pages": [
+        6
+      ],
+      "text": "Control: During a game, all cards, abilities and effects are controlled by a player. \nA player who controls cards, abilities, or effects is the controller of them. If a card or \nan ability refers to \"you\", it refers to its controller. If no controller-changing effects \nhave been applied, the controller of a card, ability, or effect is determined as below:"
+    },
+    {
+      "number": "105.3a",
+      "pages": [
+        6
+      ],
+      "text": "The controller of a card is the owner of it."
+    },
+    {
+      "number": "105.3b",
+      "pages": [
+        6
+      ],
+      "text": "The controller of an ability is the controller of the card with that ability."
+    },
+    {
+      "number": "105.3c",
+      "pages": [
+        6
+      ],
+      "text": "The controller of an effect is the controller of the ability that generates that \neffect."
+    },
+    {
+      "number": "105.4",
+      "pages": [
+        6
+      ],
+      "text": "Life: Each player has a number called their life. If a player has a life total of 0 or \nbelow, they lose the game."
+    },
+    {
+      "number": "105.4a",
+      "pages": [
+        6
+      ],
+      "text": "Life is increased and decreased by a multiple of one hundred. If an effect \ninstruct player to pay any amount of life, they pay it by a multiple of one \nhundred. A player can only pay an amount of life limited to their life total."
+    }
+  ]
+}

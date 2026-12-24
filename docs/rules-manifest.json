@@ -1,38 +1,49 @@
 {
-    "documents": [
-        {
-            "id": "comprehensive-13-1",
-            "title": "Force of Will Comprehensive Rules",
-            "version": "13.1",
-            "type": "comprehensive",
-            "format": "general",
-            "effectiveDate": "2026-09-25",
-            "status": "current",
-            "filePath": "rules/comprehensive-13-1.pdf",
-            "sourceUrl": "https://fowtcg.com/downloads/rules/comprehensive.pdf"
-        },
-        {
-            "id": "abc-1-8",
-            "title": "Arcana Battle Colosseum Rules",
-            "version": "1.8",
-            "type": "format",
-            "format": "ABC",
-            "effectiveDate": "2026-12-25",
-            "status": "scheduled",
-            "filePath": "rules/abc-1-8.pdf",
-            "sourceUrl": "https://fowtcg.com/downloads/rules/abc.pdf"
-        },
-        {
-            "id": "comprehensive-13-0",
-            "title": "Force of Will Comprehensive Rules",
-            "version": "13.0",
-            "type": "comprehensive",
-            "format": "general",
-            "effectiveDate": "2026-06-26",
-            "status": "historical",
-            "filePath": "rules/comprehensive-13-0.pdf",
-            "originalFileName": "c(5).pdf",
-            "sourceUrl": null
-        }
-    ]
+  "documents": [
+    {
+      "id": "comprehensive-13-1",
+      "title": "Force of Will Comprehensive Rules",
+      "version": "13.1",
+      "type": "comprehensive",
+      "format": "general",
+      "effectiveDate": "2026-09-25",
+      "status": "current",
+      "filePath": "rules/comprehensive-13-1.pdf",
+      "sourceUrl": "https://fowtcg.com/downloads/rules/comprehensive.pdf"
+    },
+    {
+      "id": "abc-1-8",
+      "title": "Arcana Battle Colosseum Rules",
+      "version": "1.8",
+      "type": "format",
+      "format": "ABC",
+      "effectiveDate": "2026-12-25",
+      "status": "scheduled",
+      "filePath": "rules/abc-1-8.pdf",
+      "sourceUrl": "https://fowtcg.com/downloads/rules/abc.pdf"
+    },
+    {
+      "id": "comprehensive-13-0",
+      "title": "Force of Will Comprehensive Rules",
+      "version": "13.0",
+      "type": "comprehensive",
+      "format": "general",
+      "effectiveDate": "2026-06-26",
+      "status": "historical",
+      "filePath": "rules/comprehensive-13-0.pdf",
+      "originalFileName": "c(5).pdf",
+      "sourceUrl": null
+    },
+    {
+      "id": "floor-5-2",
+      "title": "Force of Will Floor Rules",
+      "version": "5.2",
+      "type": "floor",
+      "format": "tournament",
+      "effectiveDate": "2026-12-25",
+      "status": "scheduled",
+      "filePath": "rules/floor-5-2.pdf",
+      "sourceUrl": "https://fowtcg.com/downloads/rules/floor.pdf"
+    }
+  ]
 }

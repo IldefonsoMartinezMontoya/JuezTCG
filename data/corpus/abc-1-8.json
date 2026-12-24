@@ -1,0 +1,598 @@
+{
+  "document": {
+    "id": "abc-1-8",
+    "title": "Arcana Battle Colosseum Rules",
+    "version": "1.8",
+    "type": "format",
+    "format": "ABC",
+    "effectiveDate": "2026-12-25",
+    "status": "scheduled",
+    "filePath": "rules/abc-1-8.pdf",
+    "sourceUrl": "https://fowtcg.com/downloads/rules/abc.pdf"
+  },
+  "sha256": "f1c3478c0f239dcc5472f7def0d5957c33a23d6b0ea8d60a42b15a065025500c",
+  "pageCount": 15,
+  "chunks": [
+    {
+      "id": "abc-1-8:p1:1",
+      "page": 1,
+      "section": "front_matter",
+      "text": " \n1 \n \nForce of Will Multi-Player Format \n“Arcana Battle Colosseum” Rules ver. 1.8 \nLast Update: December 25th, 2026  Effective: December 25th, 2026 \n \n100. Overview ............................................. 2 \n101. General .......................................................  \n103. How to win ...................................................  \n104. Golden rules of the game ................................  \n200. Setting up the game ............................... 4 \n201.   Constructing a Deck .......................................  \n202. Setting Up the Game ......................................  \n300. Battle.................................................. 8 \n301. Attacked Object ...........................................  \n400. Card Text and Effect ............................ 10 \n401. Changes to \"Your opponent\"..........................  \n500. Zone movement restriction .................... 12 \n501. Movement between areas of ruler or \nsub-ruler cards ............................................  \n600. Priority Sequence ................................ 13 \n700. BANNED LIST .................................... 13 \n "
+    },
+    {
+      "id": "abc-1-8:p2:1",
+      "page": 2,
+      "section": "rules",
+      "text": " \n2 \n \n100. Overview \n101. General \n101.1. This document is the description of the rules for Force of Will’s multi-player format Arcana \nBattle Colosseum (also called ABC), and its most intense game mode variant, Arcana Battle \nColosseum: Defiance (also called ABC:D). \n101.1a. The rules that differ from (ABC) to (ABC:D) are explained throughout this \ndocument, clearly indicated with (ABC) or (ABC:D).  \n101.1b. All rules that do not indicate which game mode they apply to, apply to both. \n101.2. Games of Arcana Battle Colosseum (ABC) and Arcana Battle Colosseum: Defiance \n(ABC:D) are played by two or more players.  \n101.3. For rules not listed here, apply the original Force of Will Comprehensive Rules.  \n102. How to win \n102.1. During a game, the game finishes if:  \n- If the turn player reduces the life of another player to zero or less. If that happens, the turn \nplayer wins the game. \n- If a player (who is not the turn player) or an effect controlled by a player (who is not the \nturn player) reduces the life of the turn player to zero or less. If that happens, the player \n(who is not the turn player) wins the game. \n- If a player (who is not the turn player) reduces the life of another player to zero or less \nand the turn player has 100 or more life. If that happens, the turn player wins the game. \n- If a player has three or more winning crystals. If that happens, that player wins the game. \n102.2. During a game, the game finishes if a player fulfills by themselves the losing condition, or \nfulfills the winning condition and losing condition at the same time. If that happens, the player \nwho played the previous turn wins the game. \n102.2a. There are situations where the player who played the previous turn is the same \nplayer that has fulfilled by themselves the losing condition, or where the player that \nplayed the previous turn is also fulfilling the losing condition. If that happens, apply the \n(102.2) rule until the player that played the previous turn is not fulfilling the losing \ncondition. It each player is fulfilling the losing condition, apply the (102.5) rule. "
+    },
+    {
+      "id": "abc-1-8:p3:1",
+      "page": 3,
+      "section": "rules",
+      "text": " \n3 \n \n102.3. During a game, the game finishes if a player fulfills the winning condition and losing \ncondition at the same time. If that happens, that player loses the game (102.2).  \n102.4. During a game, the game finishes if two or more players fulfills the winning condition at \nthe same time. If that happens: \n- If the turn player is one of those players, the turn player wins the game. \n- If the turn player is not one of those players, the player who is attempting to win and \nplayed the latest turn wins the game.  \n102.5. During a game, the game finishes if every player fulfills the losing condition at the same \ntime. If that happens, the turn player wins the game, even if the turn player is fulfilling the \nlosing condition. \n102.6. During a game, the game finishes if there is a loop and nobody can stop the loop time. If \nthat happens, the player that controls the card that started the loop loses the game (102.2). \n103. Golden rules of the game \n103.1. If a mandatory effect instructs you to reveal a card from “outside the game” or to move a \ncard from “outside the game” to any zone, ignore that part and do any other part of the effect \nthat you can legally do. \n103.2. The number of winning crystals cannot increase or decrease by abilities or effects. \nExceptions to this rule are abilities or effects that specify “winning crystal” in their text. \n103.3. The total cost of a ruler card in a non-ruler area is zero. \n103.4. Convoke counters can increase or decrease as a result of a battle resolution process. \nConvoke counters cannot increase or decrease by abilities or effects. Convoke counters cannot \nbecome any other kind of counter. Exceptions to this rule are abilities or effects that specify \n“(Put/remove) convoke counters” in their text. \n103.5. Players have to ignore the [Energize] ability. \n103.6. J/rulers you control with the “Arcana” race cannot lose in any way the “Arcana” race. If by \nan ability or effect a J/ruler with the “Arcana” race you control would become a non-Arcana \nJ/ruler, ignore that part of that ability or effect.  "
+    },
+    {
+      "id": "abc-1-8:p4:1",
+      "page": 4,
+      "section": "rules",
+      "text": " \n4 \n \n200. Setting up the game \n201. Constructing a Deck \n201.1. Each player prepares their deck, magic stone deck and their ruler card(s). Their deck and \ntheir magic stone deck may have only one copy of any card with the same name; although there \nare no restrictions for magic stones with the “Basic” general type. \n201.1a. Players cannot have starting cards at any area other than the ruler area, the deck, the \nmagic stone deck, and the extension rule area. \n201.1b. Players can have up to five copies in their deck or magic stone deck of a card that \nhas one of the following abilities: \n- “You may have any number of copies of this card in your deck”. \n- “You may have any number of copies of this card in your magic stone deck”. \n201.1c. Players can have up to (number) copies in their deck of a card that has a “You may \nhave up to (number) copies of this card in your deck” ability. \n201.1d. Players can play cards with «Will of Hope» and «Will of Despair» in the same deck. \n201.1e. Players can play cards with «Tales» and «Villains» in the same deck. \n201.1f. Players can play non-chant runes in the deck. \n201.2. Each player prepares one Arcana ruler card. This ruler is the \"starting ruler\" of that player \nand will keep this status for that entire game, even through any kind of area movement, and \neven if somehow its information becomes hidden. Any ruler without the starting ruler status is \nconsidered a \"non-starting ruler\" for that entire game. Players cannot choose ruler cards \nwithout the Arcana race or rulers with the “Basic” general type as their starting ruler. \nA player may choose one Arcana ruler as their starting ruler from the following list: \n- Arcana: Guardian of the Temple \n- Arcana: Holy Protector \n- Arcana: Elven Wind Sorceress \n- Arcana: Knight of Heavens \n- Arcana: Musician of Flame \n- Arcana: The Fairy King\n \n- Arcana: Leader of the Kabuki \n- Arcana: Mermaid of Misty Wind \n- Arcana: Hegemon of Murky Waters \n- Arcana: Demon of Gusting Darkness \n- Arcana: Lord of Time\n201.3. A deck is a pile of cards that contains any card (including cards released in the Teaching \nDecks) except for the following types of cards, unless specified by a starting Arcana ruler card \nor an [ABC Extension Rule] card:  "
+    },
+    {
+      "id": "abc-1-8:p5:1",
+      "page": 5,
+      "section": "rules",
+      "text": " \n5 \n \n- Rulers with the Arcana race or with the “Basic” general type. \n- Magic Stones.  \n- (Stranger) resonators. \n- J-rulers without a ruler side. \n- Sub-rulers \n- Extension Rules. \n- Cards released in the Valhalla Cluster. \n201.3a.  Depending on which game mode you are playing (ABC or ABC:D), a deck must \ncontain:  \n- In games played in the game mode (ABC), a deck must contain exactly eighty \ncards. Exactly twenty of them should have total cost 1 or less. At least, twenty-five \nof them should have total cost 2. At least, twenty of them should have total cost 3 or \nmore. \n- In games played in the game mode (ABC:D), a deck must contain exactly sixty \ncards. Exactly twenty of them should have total cost 1 or less. At least, fifteen of \nthem should have total cost 2. At least, ten of them should have total cost 3 or more. \nRegardless of which game mode you are playing (ABC or ABC:D), apply the following \nrules while deckbuilding: \n- Don’t count rulers as cards with total cost 1 or less. \n- If your starting Arcana ruler allows you to have sub-rulers in your deck, count \nthose sub-ruler cards as cards with total cost 0. \n- Alternative cards are cards whose total cost is the combined costs of both parts. \nEx. Pricia, Seeker of Friends // Pricia’s Big Show (ROL-018) has total cost 3. \n- Double-sided cards and cards with information in both sides (like rulers, [Shift] \ncards, Contracts, etc.) are cards whose attributes are the attributes of both sides. \nEx. If your starting ruler is “Arcana: Guardian of the Temple” (ABC-001), you can have in your \ndeck the card “Pandora, Girl of the Box” (CMF-013) as it counts as a light card, but you cannot \nhave the card “Alice of Light” (BFA-076) as it counts as a light/darkness card. \n201.3b.  A deck cannot contain, unless specified by the starting Arcana ruler card:  \n- Cards with no attribute. Exceptions to this rule are cards with [Kernlos]. \n- Cards with one or more attributes not shared with their starting Arcana ruler. \nEx. If your starting ruler is “Arcana: Guardian of the Temple” (ABC-001), you may have only light \nand/or fire cards in your deck with no other attributes other than light or fire. \nEx. If your starting ruler is “Arcana: Lord of Time” (ABC-SD11-000), as it has no attributes, you \nmay have only cards with no attributes in your deck. "
+    },
+    {
+      "id": "abc-1-8:p6:1",
+      "page": 6,
+      "section": "rules",
+      "text": " \n6 \n \n201.3c.  Depending on which game mode you are playing (ABC or ABC:D), a deck may \nhave a certain number of ruler cards: \n- In games played in the game mode (ABC), a deck may have up to five Ruler \ncards. \n- In games played in the game mode (ABC:D), a deck may have up to four Ruler \ncards. \nRegardless of which game mode you are playing (ABC or ABC:D), deckbuilding rules \nof those rulers are ignored while constructing a deck. \n201.4. A magic stone deck is a pile of cards containing only magic stone cards.  \n201.4a.  A magic stone deck must contain at least twelve cards and no more than a \nmaximum of twenty cards.  \n201.4b.  A magic stone deck may have any amount of basic magic stones with the same \nname.  \n201.4c.  A magic stone deck cannot contain magic stone cards with printed will symbols in \ntheir text box other than the printed will symbols on the attribute of your starting ruler, \nor other than the attribute(s) allowed to play by the [ABC Extension Rule] card in your \nExtension Rule area during setup (ignore Moon, Time, and Void printed will symbols on \nmagic stone cards for this rule). \nExceptions to this rule are Arcana rulers with no attribute. If that happens, your magic \nstone deck cannot contain magic stone cards with printed will symbols of any attribute \nother than the attribute(s) allowed to play by the [ABC Extension Rule] card in your \nExtension Rule area during setup. \nEx. If the starting Ruler is “Arcana: Guardian of the Temple” (ABC-001), your magic stone deck can have a \ncard named “Magic Stone of Heat Ray” (CMF-099) but your magic stone deck cannot have a card named \n“Magic Stone of Light Vapors” (TAT-097), as card (TAT-097) has the water will symbol printed on its text.  \nEx. If the starting Ruler is “Arcana: Mermaid of Misty Wind” (ABC-008), your magic stone deck can have a \ncard named “Magic Stone of Time” (WOM-120) as it has the water will symbol printed on its text. \n201.5. An extension rule area is the zone a player puts their extension rule card in. \n201.5a. During deck construction and setup, players can only have up to one card in their \nextension rule area. In a game played in an ABC format, regardless of which game mode \nyou are playing (ABC or ABC:D), players can only have an [ABC Extension Rule] card \nin their extension rule area. "
+    },
+    {
+      "id": "abc-1-8:p7:1",
+      "page": 7,
+      "section": "rules",
+      "text": " \n7 \n \n202. Setting Up the Game \n202.1. Before the game, All double-side cards must start the game on the \"past\", \"hope\", \"Contract \nchant\", \"Contract regalia\", \"Arcane Item regalia\", or \"Warden\" side. Ruler cards in the deck \nmust start the game on its ruler side. \n202.2. In a random fashion, each player determines their seat.  \n202.3. Depending on which game mode you are playing (ABC or ABC:D), each player sets their \nlife to: \n- In games played in the game mode (ABC), each player sets their life to 8000. \n- In games played in the game mode (ABC:D), each player sets their life to 6000.  \n202.4. Choose a player at random and that player must take the first turn. Turns proceed clockwise \nfrom that player.  \n202.5. The player who starts the game draws a card at the beginning of their first turn.  "
+    },
+    {
+      "id": "abc-1-8:p8:1",
+      "page": 8,
+      "section": "rules",
+      "text": " \n8 \n \n300. Battle \n301. Attacked Object \n301.1. Depending on which game mode you are playing (ABC or ABC:D), if a player chooses to \nattack, they can choose different attacked objects: \n- In games played in the game mode (ABC), players choose an attacked object from the \nfollowing list: \n- Any player other than themselves, unless that player is shielded (301.2).  \n- A rested J/resonator that any player other than themselves controls (even if that \nJ/resonator doesn’t have ATK and DEF), unless its controller is shielded (301.2). \n- A ruler with convoke counters on it, a sub-ruler with convoke counters on it, or a warden \nthat any player other than themselves controls, unless its controller is shielded (301.2). \n- A card legal to be an attacked object due to any effects that any player other than \nthemselves controls, unless its controller is shielded (301.2). \n- In games played in the game mode (ABC:D), players choose an attacked object from the \nfollowing list: \n- The next player on the left.  \n- A rested J/resonator that the next player on the left controls (even if that J/resonator \ndoesn’t have ATK and DEF). \n- A ruler with convoke counters on it, a sub-ruler with convoke counters on it, or a warden \nthat the next player on the left controls. \n- A card legal to be an attacked object due to any effects the next player on the left controls. \n301.2. Exclusively in a game played using the game mode Arcana Battle Colosseum (ABC), \nwhenever a player or a (ruler/warden/entity) is chosen as attacked object, at the end of that turn, \nthat player or the player controlling that (ruler/warden/entity) becomes shielded. \n301.2a. As long as a player is shielded, players cannot choose as attacked object a shielded \nplayer, a ruler or warden controlled by a shielded player, or an entity controlled by a \nshielded player. \n301.2b. A shielded player stops being shielded at the beginning of that player’s next turn. \nEx. In a game played using the game mode Arcana Battle Colosseum (ABC), there are four players in the \ngame: Player (1), Player (2), Player (3), and Player (4).  \nIn the current turn of that game, the turn order is: Player (1), Player (2), Player (3), and Player (4).  \nDuring the turn of Player (2), that player chooses to attack Player (1). At the end of that turn, Player (1) "
+    },
+    {
+      "id": "abc-1-8:p9:1",
+      "page": 9,
+      "section": "rules",
+      "text": " \n9 \n \nbecomes shielded.  \nDuring the turn of Player (3) and during the turn of Player (4), none of those players will be able to choose \nPlayer (1), a ruler or warden controlled by Player (1), or an entity controlled by Player (1) as an attacked \nobject.  \nAt the beginning of Player (1)’s next turn, that player will stop being shielded, and players will be able to \nchoose Player (1), a ruler or warden controlled by Player (1), or an entity controlled by Player (1) as an \nattacked object. \n301.2c. Any number of players can be shielded at the same time. \n301.3. If a non-Arcana J/ruler or a warden is chosen as attacked object and before the battle \ndamage it performs a judgment process, a contract process, a transcend process, or returns to \nthe ruler area, it is still considered the same attacked object. \n301.4. Exclusively in a game played using the game mode Arcana Battle Colosseum: Defiance \n(ABC:D), if the turn order is reversed, players choose attacked objects in the opposite direction \nfrom which they were choosing them before. \nEx. The turn order of a game is clockwise order, then the turn order is reversed. From now on, players take turns in \na counterclockwise order, and they choose attacked objects to the right rather than to the left. \n301.5. Players can use [Protect] even if they are not the attacked object or even if they don’t \ncontrol the attacked object. \n301.6. Whenever a J-ruler deals 600 or more battle damage to a player, that J-ruler’s controller \ngains a winning crystal. \n301.6a. A “winning crystal” is a token card with no attribute placed in the item area. \n301.7. Whenever a J/resonator would deal battle damage to a ruler or a sub-ruler with convoke \ncounters on it, or to a non-Arcana J-ruler with no ATK and DEF, remove a convoke counter \nfrom it instead.  \n301.7a. If a non-Arcana J/ruler, a non-Arcana sub-ruler, or a non-(J-ruler with a warden \nside) has no convoke counters on it, expel it by rule process. \n301.7b. If a non-Arcana J-ruler, or a non-(J-ruler with a warden side) is destroyed, expel it \ninstead by rule process.  \n301.7c. If a non-Arcana J-ruler with [Imperishable] is destroyed, remove half its convoke \ncounters rounded up instead, and put it in the ruler area, ruler side face-up. \n301.7d. If an ordered J-ruler leaves the field or the ordered card ordering it is returned to the \nruler area with its ruler side face-up, the ruler side of that order card enters the ruler area "
+    },
+    {
+      "id": "abc-1-8:p10:1",
+      "page": 10,
+      "section": "rules",
+      "text": " \n10 \n \nwith X convoke counters on it, where X is the number of convoke counters on the \nordered J-ruler had as it left the field or was returned to the ruler area with its ruler side \nface up minus one. \n301.7e. If a contracted J-ruler is destroyed, expel the contract chant or the contract regalia by \nrule process, then expel the contracted ruler by rule process. \n301.7f. If a non-Arcana J/ruler has the “Astral” condition, expel it by rule process.  "
+    },
+    {
+      "id": "abc-1-8:p11:1",
+      "page": 11,
+      "section": "rules",
+      "text": " \n11 \n \n400. Card Text and Effect \n401. Changes to \"Your opponent\". \n401.1. If a spell, an automatic ability or an activated ability refer to ‘your opponent’, it means ‘the \nnext player on your left or the next player on your right’.  \nEx. “Your opponent discards a card.” means “the next player on your left or the next player on your right \ndiscards a card.”.  \nEx. “This card deals 1000 damage to your opponent.” means “This card deals 1000 damage to the next \nplayer on your left or the next player on your right.”.  \n401.2. If a spell, an automatic ability or an activated ability refer to ‘your opponent’ and needs a \ntarget, it means ‘the next player on your left or the next player on your right’. \nEx. “Target resonator your opponent controls.” means “Target resonator the next player on your left or the \nnext player on your right controls.”.  \n401.3. If a spell, an automatic ability or an activated ability refer to ‘your opponent’ and needs two \nor more targets, its controller may choose different opponents between their next player on \ntheir left or the next player on their right.  \n401.4. If a spell, an automatic ability or an activated ability refer to ‘your opponent’, needs a \ntarget and the target is changed, the new target should be a legal target from the point of view \nof the owner of the spell, automatic ability or activated ability. \n401.5. If a spell, an automatic ability or an activated ability refer to ‘your opponent’, its controller \nhave to decide which opponent is that opponent when the spell or the ability is played. \n401.6. If a continuous ability refers to ‘your opponent’, it means ‘the next player on your left and \nthe next player on your right’.  \nEx. “Resonators entering the field under your opponent's control enter the field rested.” means “Resonators \nentering the field under the control of the next player on your left enter the field rested and resonators \nentering the field under the control of the next player on your right enter the field rested.”.  \nEx. “This card cannot attack your opponent as long as they control a J/resonator” means “This card cannot \nattack the next player on your left as long as they control a J/resonator”. This is an exception to the rule, as \nonly one opponent can be attacked. \n401.7. If a spell, an automatic ability or an activated ability refers to ‘target player’, it means ‘any \ntarget player’, including its controller.  "
+    },
+    {
+      "id": "abc-1-8:p12:1",
+      "page": 12,
+      "section": "rules",
+      "text": " \n12 \n \nEx. “This card deals 1000 damage to target player or J/resonator.” means “This card deals 1000 damage to \nany target player or any target J/resonator.”.  \n401.8. If a spell, an automatic ability or an activated ability needs a target but does not refer to \n‘you’ or ‘your opponent’, its controller may choose a target controlled by any player. \nEx. “Cancel target spell.” means “Cancel target spell controlled by any player.”. \nEx. “Destroy target J/resonator.” means “Destroy target J/resonator controlled by any player.” "
+    },
+    {
+      "id": "abc-1-8:p13:1",
+      "page": 13,
+      "section": "rules",
+      "text": " \n13 \n \n500. Zone movement restriction \n501. Movement between areas of ruler or sub-ruler cards \n501.1. If a card that has “ruler” or “sub-ruler” as its printed card type would move from one zone \nto another, it moves or not depending on the zone it is in and the zone it will move to, unless \nthe movement is specified by an Arcana J/ruler card that player controls. To know more about \nmovement between areas of ruler or sub-ruler cards, check the following list: \n- If a ruler or sub-ruler card has to move from a deck to a graveyard or removed area, it is \nexpelled by rule process. \n- If a ruler or sub-ruler card has to move from a deck to the field, it does not move. \n- If a ruler or sub-ruler card has to move from a deck to a hand, it moves. \n- If a ruler or sub-ruler card has to move from a hand to a graveyard or removed area, it is \nexpelled by rule process. \n- If a ruler or sub-ruler card has to move from a hand to the field, it does not move. \n- If a ruler or sub-ruler card has to move from a hand to a deck, it moves. \n- If a ruler or sub-ruler card has to move from anywhere to a chant-standby area, it moves. \n- If a ruler or sub-ruler card has to move from a chant-standby area to anywhere, or \nbecomes revealed or put face-up in a chant-standby area, it is expelled by rule process. \n- If a ruler or sub-ruler card has to move from anywhere to a removed area face down, it \nmoves. It will remain there as long as it remains face down. "
+    },
+    {
+      "id": "abc-1-8:p14:1",
+      "page": 14,
+      "section": "rules",
+      "text": " \n14 \n \n600. Priority Sequence \n601.1. Whenever a priority process begins, it always begins from the turn player. Then, when the \nturn player pass priority, the next player in clockwise order has the priority. \n601.1a. If the turn order is reversed, when the turn player pass priority, the next player in in \nthe opposite direction from which they were passing priority before has the priority. \n \n"
+    },
+    {
+      "id": "abc-1-8:p14:2",
+      "page": 14,
+      "section": "banned_list",
+      "text": "BANNED LIST \nThe Wanderer banned list, the Wanderer combination banned list, the Paradox banned list, \nand the Paradox combination banned list do not apply to the Arcana Battle Colosseum format, \nregardless the game mode (ABC or ABC:D) you are playing.  \nApply the following Banned List while playing games of Arcana Battle Colosseum format, \nregardless the game mode (ABC or ABC:D) you are playing. \nThis is how the banned list of Arcana Battle Colosseum looks like: (as of December 25th, 2026) \n \nBanned \no Kushiel, Archangel of Punishment (ESD2-008) \no Mirrorblade, Drifter Sword (JRV-006) \no Rumsfeld, Member of the Twelve Sacred Knights (CMB-010) \no Raging Messiah (TWS-028) \no Sprinting Steward (NWE-021) \no Advisor to the Underwater Federation, Rucheel // Rucheel, Songstress of the \nForgotten Town (TEU-019) \no Alice's World (TAT-038) \no An Unfavorable Exchange of Wealth (ATD-013) \no Insatiable Desire for Treasure (EDL-044) \no Mariabella, Sincere Engineer // Heart-to-Heart Talk (ROL-013) \no Poseidon, the Second Olympian (GRV-032) \no Student Detective League's Elected Member (TSR-041) \no The Fishing Spot of Jiang Ziya (TEU-026) \no Umr-at-Tawil (ENW-051) \no Dreiwing, Mechanized Wind of Destruction (GRV-040) \no Welser, the Progenitor of Magic (EDL-074) \no Windia, Member of the Twelve Sacred Knights (TUS-048) "
+    },
+    {
+      "id": "abc-1-8:p15:1",
+      "page": 15,
+      "section": "banned_list",
+      "text": " \n15 \n \no Academy City’s Expert Therapist (TSR-061) \no Roar of Dark Blessing (CMB-064) \no The Awakening of Grusbalesta (MSW-080) \no Whisper from the Abyss (TAT-090) \no Eurydice, Rebel against Satan (MP03-058) \no Hera, the Ninth Olympian (GRV-080) \no Magic Stone Research Institute (MSW-087) \no Ark's Gears Grail (CMB-070) \no Broken Mask of the Crusader (TSR-087) \no Laevateinn, the Demon Sword (TTW-099) \no Satan (TST-094) \no Star Scale of the Sacred Dragon (TSR-088) \n \n "
+    }
+  ],
+  "candidateRuleLocators": [
+    {
+      "number": "101.1",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 36,
+      "verified": false
+    },
+    {
+      "number": "101.1a",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 270,
+      "verified": false
+    },
+    {
+      "number": "101.1b",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 406,
+      "verified": false
+    },
+    {
+      "number": "101.2",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 492,
+      "verified": false
+    },
+    {
+      "number": "101.3",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 622,
+      "verified": false
+    },
+    {
+      "number": "102.1",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 729,
+      "verified": false
+    },
+    {
+      "number": "102.2",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 1415,
+      "verified": false
+    },
+    {
+      "number": "102.2a",
+      "page": 2,
+      "chunkId": "abc-1-8:p2:1",
+      "offsetInChunk": 1660,
+      "verified": false
+    },
+    {
+      "number": "102.3",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 7,
+      "verified": false
+    },
+    {
+      "number": "102.4",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 185,
+      "verified": false
+    },
+    {
+      "number": "102.5",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 525,
+      "verified": false
+    },
+    {
+      "number": "102.6",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 740,
+      "verified": false
+    },
+    {
+      "number": "103.1",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 964,
+      "verified": false
+    },
+    {
+      "number": "103.2",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 1184,
+      "verified": false
+    },
+    {
+      "number": "103.3",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 1372,
+      "verified": false
+    },
+    {
+      "number": "103.4",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 1440,
+      "verified": false
+    },
+    {
+      "number": "103.5",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 1774,
+      "verified": false
+    },
+    {
+      "number": "103.6",
+      "page": 3,
+      "chunkId": "abc-1-8:p3:1",
+      "offsetInChunk": 1829,
+      "verified": false
+    },
+    {
+      "number": "201.1",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 59,
+      "verified": false
+    },
+    {
+      "number": "201.1a",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 320,
+      "verified": false
+    },
+    {
+      "number": "201.1b",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 465,
+      "verified": false
+    },
+    {
+      "number": "201.1c",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 739,
+      "verified": false
+    },
+    {
+      "number": "201.1d",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 895,
+      "verified": false
+    },
+    {
+      "number": "201.1e",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 987,
+      "verified": false
+    },
+    {
+      "number": "201.1f",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 1065,
+      "verified": false
+    },
+    {
+      "number": "201.2",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 1120,
+      "verified": false
+    },
+    {
+      "number": "201.3",
+      "page": 4,
+      "chunkId": "abc-1-8:p4:1",
+      "offsetInChunk": 2016,
+      "verified": false
+    },
+    {
+      "number": "201.3a",
+      "page": 5,
+      "chunkId": "abc-1-8:p5:1",
+      "offsetInChunk": 227,
+      "verified": false
+    },
+    {
+      "number": "201.3b",
+      "page": 5,
+      "chunkId": "abc-1-8:p5:1",
+      "offsetInChunk": 1746,
+      "verified": false
+    },
+    {
+      "number": "201.3c",
+      "page": 6,
+      "chunkId": "abc-1-8:p6:1",
+      "offsetInChunk": 7,
+      "verified": false
+    },
+    {
+      "number": "201.4",
+      "page": 6,
+      "chunkId": "abc-1-8:p6:1",
+      "offsetInChunk": 436,
+      "verified": false
+    },
+    {
+      "number": "201.4a",
+      "page": 6,
+      "chunkId": "abc-1-8:p6:1",
+      "offsetInChunk": 518,
+      "verified": false
+    },
+    {
+      "number": "201.4b",
+      "page": 6,
+      "chunkId": "abc-1-8:p6:1",
+      "offsetInChunk": 628,
+      "verified": false
+    },
+    {
+      "number": "201.4c",
+      "page": 6,
+      "chunkId": "abc-1-8:p6:1",
+      "offsetInChunk": 721,
+      "verified": false
+    },
+    {
+      "number": "201.5",
+      "page": 6,
+      "chunkId": "abc-1-8:p6:1",
+      "offsetInChunk": 1932,
+      "verified": false
+    },
+    {
+      "number": "201.5a",
+      "page": 6,
+      "chunkId": "abc-1-8:p6:1",
+      "offsetInChunk": 2019,
+      "verified": false
+    },
+    {
+      "number": "202.1",
+      "page": 7,
+      "chunkId": "abc-1-8:p7:1",
+      "offsetInChunk": 33,
+      "verified": false
+    },
+    {
+      "number": "202.2",
+      "page": 7,
+      "chunkId": "abc-1-8:p7:1",
+      "offsetInChunk": 267,
+      "verified": false
+    },
+    {
+      "number": "202.3",
+      "page": 7,
+      "chunkId": "abc-1-8:p7:1",
+      "offsetInChunk": 332,
+      "verified": false
+    },
+    {
+      "number": "202.4",
+      "page": 7,
+      "chunkId": "abc-1-8:p7:1",
+      "offsetInChunk": 597,
+      "verified": false
+    },
+    {
+      "number": "202.5",
+      "page": 7,
+      "chunkId": "abc-1-8:p7:1",
+      "offsetInChunk": 717,
+      "verified": false
+    },
+    {
+      "number": "301.1",
+      "page": 8,
+      "chunkId": "abc-1-8:p8:1",
+      "offsetInChunk": 42,
+      "verified": false
+    },
+    {
+      "number": "301.2",
+      "page": 8,
+      "chunkId": "abc-1-8:p8:1",
+      "offsetInChunk": 1366,
+      "verified": false
+    },
+    {
+      "number": "301.2a",
+      "page": 8,
+      "chunkId": "abc-1-8:p8:1",
+      "offsetInChunk": 1639,
+      "verified": false
+    },
+    {
+      "number": "301.2b",
+      "page": 8,
+      "chunkId": "abc-1-8:p8:1",
+      "offsetInChunk": 1840,
+      "verified": false
+    },
+    {
+      "number": "301.2c",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 495,
+      "verified": false
+    },
+    {
+      "number": "301.3",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 560,
+      "verified": false
+    },
+    {
+      "number": "301.4",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 816,
+      "verified": false
+    },
+    {
+      "number": "301.5",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 1266,
+      "verified": false
+    },
+    {
+      "number": "301.6",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 1393,
+      "verified": false
+    },
+    {
+      "number": "301.6a",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 1517,
+      "verified": false
+    },
+    {
+      "number": "301.7",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 1605,
+      "verified": false
+    },
+    {
+      "number": "301.7a",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 1809,
+      "verified": false
+    },
+    {
+      "number": "301.7b",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 1963,
+      "verified": false
+    },
+    {
+      "number": "301.7c",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 2085,
+      "verified": false
+    },
+    {
+      "number": "301.7d",
+      "page": 9,
+      "chunkId": "abc-1-8:p9:1",
+      "offsetInChunk": 2256,
+      "verified": false
+    },
+    {
+      "number": "301.7e",
+      "page": 10,
+      "chunkId": "abc-1-8:p10:1",
+      "offsetInChunk": 205,
+      "verified": false
+    },
+    {
+      "number": "301.7f",
+      "page": 10,
+      "chunkId": "abc-1-8:p10:1",
+      "offsetInChunk": 368,
+      "verified": false
+    },
+    {
+      "number": "401.1",
+      "page": 11,
+      "chunkId": "abc-1-8:p11:1",
+      "offsetInChunk": 69,
+      "verified": false
+    },
+    {
+      "number": "401.2",
+      "page": 11,
+      "chunkId": "abc-1-8:p11:1",
+      "offsetInChunk": 522,
+      "verified": false
+    },
+    {
+      "number": "401.3",
+      "page": 11,
+      "chunkId": "abc-1-8:p11:1",
+      "offsetInChunk": 855,
+      "verified": false
+    },
+    {
+      "number": "401.4",
+      "page": 11,
+      "chunkId": "abc-1-8:p11:1",
+      "offsetInChunk": 1100,
+      "verified": false
+    },
+    {
+      "number": "401.5",
+      "page": 11,
+      "chunkId": "abc-1-8:p11:1",
+      "offsetInChunk": 1365,
+      "verified": false
+    },
+    {
+      "number": "401.6",
+      "page": 11,
+      "chunkId": "abc-1-8:p11:1",
+      "offsetInChunk": 1560,
+      "verified": false
+    },
+    {
+      "number": "401.7",
+      "page": 11,
+      "chunkId": "abc-1-8:p11:1",
+      "offsetInChunk": 2268,
+      "verified": false
+    },
+    {
+      "number": "401.8",
+      "page": 12,
+      "chunkId": "abc-1-8:p12:1",
+      "offsetInChunk": 163,
+      "verified": false
+    },
+    {
+      "number": "501.1",
+      "page": 13,
+      "chunkId": "abc-1-8:p13:1",
+      "offsetInChunk": 97,
+      "verified": false
+    },
+    {
+      "number": "601.1",
+      "page": 14,
+      "chunkId": "abc-1-8:p14:1",
+      "offsetInChunk": 32,
+      "verified": false
+    },
+    {
+      "number": "601.1a",
+      "page": 14,
+      "chunkId": "abc-1-8:p14:1",
+      "offsetInChunk": 211,
+      "verified": false
+    }
+  ]
+}

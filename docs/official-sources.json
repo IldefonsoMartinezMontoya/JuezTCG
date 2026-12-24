@@ -1,0 +1,41 @@
+{
+  "reviewedOn": "2026-12-24",
+  "sources": [
+    {
+      "id": "banned-list",
+      "type": "ban-list",
+      "url": "https://fowtcg.com/rules/banned-list/",
+      "ingestion": "reference-only"
+    },
+    {
+      "id": "card-database",
+      "type": "card-text",
+      "url": "https://fowtcg.com/cardlist",
+      "ingestion": "reference-only"
+    },
+    {
+      "id": "floor-abc-errata-2026-12-23",
+      "type": "official-update",
+      "url": "https://fowtcg.com/news/rules-update-floor-rules-abc-errata/",
+      "publishedOn": "2026-12-23",
+      "ingestion": "summary-only",
+      "notes": "Anuncia Floor 5.2 y ABC 1.8 para el 25 de diciembre y correcciones de ISD1-001, NEV-037 y ABC-SD12-002. Consultar el texto oficial para resolver interacciones."
+    },
+    {
+      "id": "energize-2026-12-24",
+      "type": "official-update",
+      "url": "https://fowtcg.com/news/rules-update-paradoxical-energize/",
+      "publishedOn": "2026-12-24",
+      "effectiveDate": "2026-12-25",
+      "ingestion": "summary-only",
+      "notes": "Anuncia cambios de Energize según formato. La redacción propuesta distingue Origin y Wanderer de Paradox, Cluster y Sealed. Verificar otros formatos en la fuente."
+    },
+    {
+      "id": "neverland-qa-2026-12-24",
+      "type": "official-qa",
+      "url": "https://fowtcg.com/news/welcome-to-neverland-i1-questions-and-answers/",
+      "publishedOn": "2026-12-24",
+      "ingestion": "reference-only"
+    }
+  ]
+}

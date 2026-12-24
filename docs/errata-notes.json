@@ -1,0 +1,26 @@
+{
+  "sourceId": "floor-abc-errata-2026-12-23",
+  "sourceUrl": "https://fowtcg.com/news/rules-update-floor-rules-abc-errata/",
+  "publishedOn": "2026-12-23",
+  "verification": "summary-only",
+  "entries": [
+    {
+      "cardId": "ISD1-001",
+      "name": "Spirit Whisperer, Tiger Lily",
+      "field": "ability",
+      "note": "La corrección se refiere a disparar las habilidades de entrada de un resonador propio en reposo cuando se infusiona."
+    },
+    {
+      "cardId": "NEV-037",
+      "name": "Gem Collector Mermaid",
+      "field": "ability",
+      "note": "La producción de voluntad depende del atributo de la gema desterrada y contempla el gasto de voluntad de viento."
+    },
+    {
+      "cardId": "ABC-SD12-002",
+      "name": "Zehn’s Gears Titan, Einsberg",
+      "field": "race",
+      "note": "La raza corregida indicada por el anuncio es Gears, Machine."
+    }
+  ]
+}
