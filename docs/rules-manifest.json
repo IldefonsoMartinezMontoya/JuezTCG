@@ -9,7 +9,7 @@
             "effectiveDate": "2026-09-25",
             "status": "current",
             "filePath": "rules/comprehensive-13-1.pdf",
-            "sourceUrl": ""
+            "sourceUrl": "https://fowtcg.com/downloads/rules/comprehensive.pdf"
         },
         {
             "id": "abc-1-8",
@@ -20,7 +20,7 @@
             "effectiveDate": "2026-12-25",
             "status": "scheduled",
             "filePath": "rules/abc-1-8.pdf",
-            "sourceUrl": ""
+            "sourceUrl": "https://fowtcg.com/downloads/rules/abc.pdf"
         },
         {
             "id": "comprehensive-13-0",
