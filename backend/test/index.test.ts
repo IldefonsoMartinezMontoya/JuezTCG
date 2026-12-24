@@ -15,3 +15,11 @@ it("returns the judge health status", async () => {
 		status: "ok",
 	});
 });
+it("rejects an empty search", async () => {
+	const response = await exports.default.fetch("https://example.com/api/rules/search");
+
+	expect(response.status).toBe(400);
+	expect(await response.json()).toEqual({
+		error: "Escribe entre 2 y 100 caracteres.",
+	});
+});
