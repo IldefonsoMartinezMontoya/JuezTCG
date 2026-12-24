@@ -14,6 +14,10 @@ export default defineConfig({
 		},
 		env: {
 			WORLD: bindings.text("World"),
+			DB: bindings.d1({
+				id: "87b36438-2583-424d-a214-5764522e9cb0",
+				name: "fow-judge-local",
+			}),
 		},
 	},
 });
