@@ -17,10 +17,11 @@ requieren comprobar el texto oficial y la lista vigente del formato. La validaci
 de referencias comprueba identificadores, pero no demuestra que el veredicto sea
 correcto.
 
-La aplicación aún no está publicada ni dispone del acceso privado solicitado.
-El uso real de Workers AI y el funcionamiento en la nube requieren verificación
-adicional. La interfaz incluye un manifiesto instalable y una caché local de la
-interfaz para producción. Las consultas necesitan conexión.
+La aplicación está publicada en
+[Force of Will Judge](https://fow-judge.limoncio-pelicular-proyecto-2026.workers.dev).
+Una consulta real a Workers AI devolvió una respuesta con fuentes. El servicio
+es público y las consultas consumen cuota de IA. La interfaz incluye un manifiesto
+instalable y una caché local para producción. Las consultas necesitan conexión.
 El historial conserva hasta 30 consultas completadas en el navegador y puede
 borrarse desde la interfaz. Aún no hay historial compartido entre dispositivos.
 

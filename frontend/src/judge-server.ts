@@ -1,4 +1,5 @@
 const storageKey = 'fow-judge-server'
+const defaultServerUrl = 'https://fow-judge.limoncio-pelicular-proyecto-2026.workers.dev'
 
 export function normalizeServerUrl(value: string): string {
   let url: URL
@@ -17,9 +18,9 @@ export function normalizeServerUrl(value: string): string {
 export function readServerUrl(): string {
   try {
     const saved = localStorage.getItem(storageKey)
-    return saved ? normalizeServerUrl(saved) : ''
+    return saved ? normalizeServerUrl(saved) : defaultServerUrl
   } catch {
-    return ''
+    return defaultServerUrl
   }
 }
 

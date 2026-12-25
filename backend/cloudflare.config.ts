@@ -3,7 +3,7 @@ import * as entrypoint from "./src/index.ts" with { type: "cf-worker" };
 
 export default defineConfig(({ mode }) => ({
 	worker: {
-		name: "backend",
+		name: "fow-judge",
 		compatibilityDate: "2026-12-17",
 		entrypoint,
 		observability: {
@@ -18,8 +18,8 @@ export default defineConfig(({ mode }) => ({
 				? { AI: bindings.ai({ dev: { remote: true } }) }
 				: null),
 			DB: bindings.d1({
-    			id: "5f6a5e9c-04f2-4f55-9657-4c06b6061871",
-    			name: "fow-judge-production",
+				id: "5f6a5e9c-04f2-4f55-9657-4c06b6061871",
+				name: "fow-judge-production",
 			}),
 		},
 	},

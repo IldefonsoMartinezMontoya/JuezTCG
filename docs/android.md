@@ -4,17 +4,18 @@ La aplicación Android incluye la interfaz React mediante Capacitor. Las consult
 se envían al servidor del juez, que debe estar disponible por HTTPS. La APK no
 incluye el modelo de IA ni la base de datos.
 
+La APK incluye por defecto la dirección de
+[Force of Will Judge](https://fow-judge.limoncio-pelicular-proyecto-2026.workers.dev).
+
 ## Probar la APK
 
 La compilación de prueba se genera en
 `frontend/android/app/build/outputs/apk/debug/app-debug.apk`.
-Tras instalarla en un dispositivo Android compatible, abre «Servidor del juez» e
-introduce la dirección base del servidor alojado. No añadas `/api/judge` a la
-dirección. La dirección se guarda en el dispositivo y se puede cambiar después.
+Tras instalarla en un dispositivo Android compatible, puedes consultar el juez
+directamente. «Servidor del juez» permite cambiar la dirección base si fuera necesario.
 
 `localhost` en el móvil se refiere al propio móvil. Para usar la aplicación desde
-otros dispositivos hace falta un servidor accesible desde ellos. El proyecto aún
-requiere alojamiento y comprobación del acceso privado antes de compartirlo.
+otros dispositivos hace falta conexión a Internet para consultar el servidor.
 
 ## Regenerar la APK en Windows
 
