@@ -1,0 +1,152 @@
+[
+	{
+		"question": "Una criatura entra y dispara una habilidad automática. Mi rival la destruye antes de que se juegue la habilidad. ¿Se resuelve?",
+		"references": ["906.1", "906.3d", "906.3"],
+		"note": "Distinguir disparar una habilidad automática de jugarla y resolverla."
+	},
+	{
+		"question": "Los dos jugadores pasan prioridad seguidamente y hay una habilidad en la chase area. ¿Qué ocurre?",
+		"references": ["601.1", "605.1"],
+		"note": "Comprobar el orden de resolución tras pases consecutivos."
+	},
+	{
+		"question": "Juego una habilidad con objetivo legal. Antes de resolverla, el objetivo deja de ser legal. ¿Qué pasa con el resto del efecto?",
+		"references": ["903.3a"],
+		"note": "Distinguir objetivos ilegales de efectos que no dependen de ellos."
+	},
+	{
+		"question": "Quiero jugar una habilidad que requiere un objetivo, pero no hay ningún objetivo legal. ¿Puedo jugarla?",
+		"references": ["903.2i"],
+		"note": "Comprobar la elección de objetivos al jugar la habilidad."
+	},
+	{
+		"question": "Mi rival cancela una habilidad que está en la chase area. ¿Dónde termina la habilidad? ¿Y si fuera una carta?",
+		"references": ["1012.1"],
+		"note": "Distinguir la cancelación de una habilidad y de una carta."
+	},
+	{
+		"question": "¿Cómo descanso una carta y cómo la recupero? ¿Qué orientación tiene en cada estado?",
+		"references": ["1013.1", "303.1", "303.1a"],
+		"note": "Relacionar las acciones con la orientación de la carta."
+	},
+	{
+		"question": "Un efecto obligatorio me pide robar tres cartas y solo puedo realizar parte del efecto. ¿Qué regla se aplica?",
+		"references": ["104.2"],
+		"note": "Comprobar el principio de realizar la parte posible de un efecto obligatorio, sin ignorar otras reglas del robo."
+	},
+	{
+		"question": "Un efecto opcional exige hacer varias cosas y una es imposible. ¿Puedo hacer solo una parte?",
+		"references": ["104.3"],
+		"note": "Distinguir un efecto opcional incompleto de uno obligatorio."
+	},
+	{
+		"question": "Una regla me prohíbe hacer algo y otro efecto me dice que lo haga. ¿Cuál prevalece?",
+		"references": ["104.6"],
+		"note": "Explicar la prohibición y advertir la excepción relativa a construcción de mazos."
+	},
+	{
+		"question": "El texto de una carta contradice las reglas generales. ¿Qué tiene prioridad?",
+		"references": ["104.1"],
+		"note": "Identificar la precedencia del texto de carta ante una contradicción."
+	},
+	{
+		"question": "Ambos jugadores pierden la partida al mismo tiempo. ¿Cómo termina?",
+		"references": ["103.3"],
+		"note": "Reconocer el empate por pérdida simultánea."
+	},
+	{
+		"question": "¿De dónde sale la carta cuando un efecto me hace robar una carta?",
+		"references": ["1009.1"],
+		"note": "Identificar el movimiento desde la parte superior del mazo a la mano."
+	},
+	{
+		"question": "Una criatura recibe daño y luego un jugador recibe daño. ¿Cómo se registra cada uno?",
+		"references": ["1007.1", "1007.2"],
+		"note": "Distinguir daño marcado en J/resonadores y pérdida de vida del jugador."
+	},
+	{
+		"question": "Un efecto hace daño por cada carta de un tipo. ¿Se hace todo el daño a la vez?",
+		"references": ["1007.3", "1007.3a"],
+		"note": "Explicar el daño conjunto salvo indicación distinta."
+	},
+	{
+		"question": "¿Puedo aplicar banish a una carta de mi rival si el efecto no dice que puedo?",
+		"references": ["1011.2"],
+		"note": "Distinguir el control de la carta y las excepciones expresas."
+	},
+	{
+		"question": "¿Puedo hacer banish a un ruler con un efecto normal de banish?",
+		"references": ["1011.1"],
+		"note": "Identificar las restricciones de banish según el tipo de carta."
+	},
+	{
+		"question": "Un resonador no puede ser destruido. ¿Qué ocurre si un efecto intenta destruirlo?",
+		"references": ["1010.3"],
+		"note": "Aplicar la prohibición de destrucción."
+	},
+	{
+		"question": "¿Qué significa exactamente la palabra clave [Enter] en una carta?",
+		"references": ["1140.2"],
+		"note": "Relacionar la palabra clave con entrar al campo."
+	},
+	{
+		"question": "Una habilidad automática retrasada se dispara una vez. ¿Se vuelve a disparar si ocurre lo mismo?",
+		"references": ["906.5a"],
+		"note": "Explicar que normalmente se dispara una sola vez, salvo indicación distinta."
+	},
+	{
+		"question": "Una habilidad activada tiene un coste. ¿Cuándo puede jugarla su controlador?",
+		"references": ["905.1"],
+		"note": "Relacionar prioridad, coste y condiciones de tiempo indicadas."
+	},
+	{
+		"question": "¿Durante cuánto tiempo aplica el efecto de una habilidad continua mientras está activa?",
+		"references": ["904.1"],
+		"note": "Distinguir habilidad continua y efecto mientras esté activa."
+	},
+	{
+		"question": "Un efecto de reemplazo cambia lo que iba a ocurrir. ¿Sucede también el evento original?",
+		"references": ["910.1"],
+		"note": "Identificar que el evento reemplazado no sucede si se aplica el reemplazo."
+	},
+	{
+		"question": "Un efecto necesita información de una carta que salió de su zona antes de resolver. ¿Qué información usa?",
+		"references": ["911.1"],
+		"note": "Reconocer la última información conocida cuando corresponde."
+	},
+	{
+		"question": "¿Puede un resonador sin [Flying] bloquear a un atacante con [Flying]?",
+		"references": ["1107.2"],
+		"note": "Aplicar la restricción de bloqueo de Flying."
+	},
+	{
+		"question": "Un resonador entra este turno con [Swiftness]. ¿Puede atacar y usar habilidades activadas con coste de reposo?",
+		"references": ["1108.2"],
+		"note": "Reconocer lo que permite Swiftness y las demás condiciones normales."
+	},
+	{
+		"question": "Un atacante tiene [First Strike]. ¿Cuándo hace su daño de batalla?",
+		"references": ["1105.2"],
+		"note": "Distinguir la etapa de daño de First Strike del daño normal."
+	},
+	{
+		"question": "Una carta tiene [Quickcast]. ¿Cuándo puedo jugarla si tengo prioridad?",
+		"references": ["1112.2"],
+		"note": "Explicar la posibilidad de jugarla durante la prioridad."
+	},
+	{
+		"question": "En la construcción normal del mazo, ¿cuántas copias de una carta con el mismo nombre puedo incluir?",
+		"references": ["402.3b"],
+		"note": "Indicar el límite general y señalar que pueden existir excepciones."
+	},
+	{
+		"question": "¿Qué cartas recupera el jugador al llegar a su fase de recuperación?",
+		"references": ["503.5"],
+		"note": "Identificar las áreas cubiertas y el controlador."
+	},
+	{
+		"question": "En el primer turno de un jugador, ¿se realiza su fase de recuperación?",
+		"references": ["503.1"],
+		"note": "Distinguir el primer turno de ese jugador y la fase omitida."
+	}
+]

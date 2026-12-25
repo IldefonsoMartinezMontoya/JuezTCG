@@ -7,7 +7,7 @@
       "type": "comprehensive",
       "format": "general",
       "effectiveDate": "2026-09-25",
-      "status": "current",
+      "status": "historical",
       "filePath": "rules/comprehensive-13-1.pdf",
       "sourceUrl": "https://fowtcg.com/downloads/rules/comprehensive.pdf"
     },
@@ -44,6 +44,17 @@
       "status": "scheduled",
       "filePath": "rules/floor-5-2.pdf",
       "sourceUrl": "https://fowtcg.com/downloads/rules/floor.pdf"
+    },
+    {
+      "id": "comprehensive-13-2",
+      "title": "Force of Will Comprehensive Rules",
+      "version": "13.2",
+      "type": "comprehensive",
+      "format": "general",
+      "effectiveDate": "2026-12-25",
+      "status": "current",
+      "filePath": "rules/comprehensive-13-2.pdf",
+      "sourceUrl": "https://fowtcg.com/downloads/rules/comprehensive.pdf"
     }
   ]
 }

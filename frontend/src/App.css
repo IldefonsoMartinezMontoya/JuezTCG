@@ -9,8 +9,18 @@
   margin-bottom: 32px;
 }
 
+.judge-mark {
+  display: block;
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 10px;
+}
+
 .judge-header h1 {
   color: #b69cff;
+  letter-spacing: 0.035em;
+  margin: 0;
+  line-height: 1.2;
 }
 
 .judge-panel {
@@ -37,4 +47,239 @@
   border-radius: 8px;
   background: #7654cf;
   color: white;
+}
+
+.judge-panel label,
+.judge-panel textarea {
+  display: block;
+}
+
+.judge-panel select {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  color: #f1f1f5;
+  background: #101018;
+  border: 1px solid #48485c;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.judge-panel .tournament-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.scope-label {
+  color: #bfb9d7;
+  font-size: 0.9rem;
+}
+
+.judge-panel label {
+  margin-bottom: 8px;
+}
+
+.judge-panel button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.consultation-list {
+  margin-top: 24px;
+}
+
+.consultation + .consultation {
+  border-top: 1px solid #36364a;
+  margin-top: 24px;
+  padding-top: 12px;
+}
+
+.judge-answer {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.judge-sources details {
+  margin: 8px 0;
+  padding: 10px;
+  border: 1px solid #36364a;
+  border-radius: 8px;
+}
+
+.judge-sources summary {
+  cursor: pointer;
+}
+
+.judge-error {
+  color: #ffaaa9;
+}
+
+.formatted-answer {
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.formatted-answer h5 {
+  font-size: 1rem;
+  color: #c6b5ff;
+  margin: 18px 0 6px;
+}
+
+.formatted-answer p {
+  margin: 6px 0;
+}
+
+.formatted-answer ul {
+  padding-left: 24px;
+}
+
+.citation {
+  color: #c6b5ff;
+  text-underline-offset: 3px;
+}
+
+.judge-sources details {
+  scroll-margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  .judge {
+    width: 100%;
+    padding: max(20px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left));
+  }
+
+  .judge-header {
+    margin-bottom: 20px;
+  }
+
+  .judge-header h1 {
+    font-size: clamp(1.45rem, 6vw, 2rem);
+    line-height: 1.15;
+    margin: 0 0 6px;
+  }
+
+  .judge-mark {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 8px;
+  }
+
+  .judge-header p {
+    margin: 0;
+    color: #c5c2d4;
+    font-size: 0.95rem;
+  }
+
+  .judge-panel {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .judge-panel h2 {
+    font-size: 1.3rem;
+    line-height: 1.25;
+    margin: 0 0 8px;
+  }
+
+  .judge-panel > p {
+    margin: 0 0 16px;
+  }
+
+  .judge-panel select,
+  .judge-panel textarea,
+  .server-settings input {
+    font-size: 16px;
+    min-height: 48px;
+  }
+
+  .judge-panel textarea {
+    min-height: 120px;
+  }
+
+  .judge-panel button,
+  .server-settings button {
+    min-height: 48px;
+    width: 100%;
+  }
+
+  .judge-panel .tournament-option {
+    min-height: 44px;
+    margin-bottom: 8px;
+  }
+
+  .tournament-option input {
+    width: 20px;
+    height: 20px;
+    accent-color: #9474ed;
+  }
+
+  .consultation-list {
+    margin-top: 16px;
+  }
+
+  .judge-sources summary,
+  .server-settings summary {
+    min-height: 44px;
+    align-content: center;
+  }
+
+  .judge-sources details {
+    padding: 4px 10px;
+  }
+}
+
+.server-settings {
+  background: #1b1b28;
+  border: 1px solid #36364a;
+  border-radius: 12px;
+  padding: 8px 16px;
+  margin-bottom: 16px;
+}
+
+.server-settings summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.server-settings label,
+.server-settings input {
+  display: block;
+}
+
+.server-settings input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #48485c;
+  border-radius: 8px;
+  background: #101018;
+  color: #f1f1f5;
+}
+
+.server-settings button {
+  margin: 12px 0;
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #7654cf;
+  color: white;
+}
+
+.judge-panel,
+.server-settings {
+  overflow-wrap: anywhere;
+}
+
+.judge-panel button:not(:disabled),
+.server-settings button {
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .server-settings summary {
+    min-height: 44px;
+    align-content: center;
+  }
 }

@@ -1,0 +1,140 @@
+{
+  "document": "comprehensive-13-2",
+  "rules": 1428,
+  "mechanicalErrors": [],
+  "evaluationReferencesMissing": [],
+  "manualReviewQueue": [
+    {
+      "rule": "104.9",
+      "pages": [
+        5,
+        5
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "104.13",
+      "pages": [
+        6,
+        6
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "206.4",
+      "pages": [
+        11,
+        12
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "212.3",
+      "pages": [
+        13,
+        18
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "712.2d",
+      "pages": [
+        40,
+        40
+      ],
+      "reasons": [
+        "Referencia numerada dentro del texto"
+      ]
+    },
+    {
+      "rule": "903.2i",
+      "pages": [
+        53,
+        53
+      ],
+      "reasons": [
+        "Texto largo",
+        "Referencia numerada dentro del texto"
+      ]
+    },
+    {
+      "rule": "905.1c",
+      "pages": [
+        57,
+        58
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "907.1",
+      "pages": [
+        61,
+        61
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "910.6",
+      "pages": [
+        67,
+        67
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "910.8",
+      "pages": [
+        67,
+        68
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "1020.1",
+      "pages": [
+        77,
+        78
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    },
+    {
+      "rule": "1145.2c",
+      "pages": [
+        101,
+        102
+      ],
+      "reasons": [
+        "Referencia numerada dentro del texto"
+      ]
+    },
+    {
+      "rule": "1199.2",
+      "pages": [
+        114,
+        115
+      ],
+      "reasons": [
+        "Texto largo"
+      ]
+    }
+  ],
+  "note": "La comparación del inicio y las páginas no verifica el significado ni la integridad del texto."
+}

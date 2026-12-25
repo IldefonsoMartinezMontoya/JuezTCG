@@ -12,5 +12,13 @@
 		"verbatimModuleSyntax": true,
 		"skipLibCheck": true
 	},
-	"include": ["src", "test", "cloudflare.config.ts", ".cloudflare/types"]
+	"include": [
+		"src",
+		"test",
+		"ai-smoke/index.ts",
+		"ai-smoke/cloudflare.config.ts",
+		"cloudflare.config.ts",
+		"vite.app.config.ts",
+		".cloudflare/types"
+	]
 }

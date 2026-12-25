@@ -1,0 +1,35 @@
+[
+  {
+    "id": "ban-update-abc-2026-12-25",
+    "label": "Cambios de lista ABC",
+    "title": "Rules Update: Comprehensive Rules and Banned List",
+    "publishedOn": "2026-12-25",
+    "effectiveDate": "2026-12-25",
+    "url": "https://fowtcg.com/news/rules-update-comprehensive-rules-banned-list/",
+    "keywords": ["GRV-032", "Poseidon, the Second Olympian", "GRV-080", "Hera, the Ninth Olympian", "TWS-025", "Flighter of the Underground Fighting Arena", "MSW-102", "The Magic Stone of the Six Sages"],
+    "formats": ["ABC", "ABC:D"],
+    "summary": "El anuncio añade Poseidon (GRV-032) y Hera (GRV-080) a la lista de prohibidas de ABC y retira Flighter (TWS-025) y The Magic Stone of the Six Sages (MSW-102). Consulta la lista y el anuncio para el alcance exacto."
+  },
+  {
+    "id": "ban-update-wanderer-2026-12-25",
+    "label": "Cambios de lista Wanderer",
+    "title": "Rules Update: Comprehensive Rules and Banned List",
+    "publishedOn": "2026-12-25",
+    "effectiveDate": "2026-12-25",
+    "url": "https://fowtcg.com/news/rules-update-comprehensive-rules-banned-list/",
+    "keywords": ["ADW-075", "Wolfgang, Guide of the Demonic World", "MSW-102", "The Magic Stone of the Six Sages", "JRV-099", "Ravidra, the Forgotten City", "MSW-073", "Grusbalesta"],
+    "formats": ["Wanderer", "Paradox"],
+    "summary": "El anuncio restringe Wolfgang al sideboard en Wanderer, retira The Magic Stone of the Six Sages de la lista de Wanderer y añade la combinación Grusbalesta + Ravidra. Paradox hereda las restricciones de Wanderer según la lista oficial. Consulta los detalles del anuncio y la lista vigente."
+  },
+  {
+    "id": "ban-update-paradox-2026-12-25",
+    "label": "Cambios de lista Paradox",
+    "title": "Rules Update: Comprehensive Rules and Banned List",
+    "publishedOn": "2026-12-25",
+    "effectiveDate": "2026-12-25",
+    "url": "https://fowtcg.com/news/rules-update-comprehensive-rules-banned-list/",
+    "keywords": ["ESD2-009", "To Arms!", "DRC-003", "Engraved Rune of the Setting Sun", "DRC-088", "The Halfblood Prodigy, Nero", "JRV-063", "Nomadic Trailbound Mistress", "MP03-088", "Journal of Knowledge of the Six Sages", "MP03-091", "Magic Stone of Knowledge"],
+    "formats": ["Paradox"],
+    "summary": "El anuncio contiene nuevas prohibiciones y retiradas para Paradox, incluidas restricciones específicas para Rune Decks. La categoría y la combinación deben verificarse en el anuncio oficial."
+  }
+]

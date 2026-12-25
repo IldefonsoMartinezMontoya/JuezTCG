@@ -1,7 +1,8 @@
 import { env } from "cloudflare:workers";
-import { buildRuleContext } from "./context";
-import type { RuleSource } from "./context";
-import { expandConcepts, getDefinitionPhrases } from "./retrieve";
+import { CloudflareJudgeProvider } from "./cloudflare-judge";
+import { answerQuestion } from "./judge-query";
+import { searchRules } from "./search-rules";
+import { readRuleScope } from "./rule-scope";
 
 type SearchResult = {
 	documentId: string;
@@ -15,6 +16,65 @@ type SearchResult = {
 export default {
 	async fetch(request: Request): Promise<Response> {
 		const url = new URL(request.url);
+
+		if (url.pathname === "/api/judge") {
+			const headers = { "Content-Type": "application/json; charset=utf-8" };
+			if (request.method !== "POST") {
+				return Response.json({ error: "Usa POST." }, { status: 405, headers });
+			}
+
+			let body: unknown;
+			try {
+				body = await request.json();
+			} catch {
+				return Response.json({ error: "El cuerpo debe ser JSON." }, { status: 400, headers });
+			}
+
+			const question =
+				typeof body === "object" &&
+				body !== null &&
+				"question" in body &&
+				typeof body.question === "string"
+					? body.question.trim()
+					: "";
+			if (question.length < 2 || question.length > 1200) {
+				return Response.json(
+					{ error: "Escribe entre 2 y 1200 caracteres." },
+					{ status: 400, headers },
+				);
+			}
+			const scope = readRuleScope(
+				typeof body === "object" && body !== null && "scope" in body ? body.scope : undefined,
+			);
+			if (!scope) {
+				return Response.json(
+					{ error: "Formato de juego no reconocido." },
+					{ status: 400, headers },
+				);
+			}
+
+			const ai = (env as Env & { AI?: Ai }).AI;
+			if (!ai) {
+				return Response.json(
+					{ error: "Workers AI no está activo en este entorno." },
+					{ status: 503, headers },
+				);
+			}
+
+			try {
+				return Response.json(
+					await answerQuestion(env.DB, new CloudflareJudgeProvider(ai), question, scope),
+					{
+						headers,
+					},
+				);
+			} catch {
+				return Response.json(
+					{ error: "No se pudo completar la consulta." },
+					{ status: 502, headers },
+				);
+			}
+		}
 
 		if (url.pathname === "/api/health") {
 			return Response.json({
@@ -82,7 +142,7 @@ export default {
       WHERE r.document_id = ?
         AND r.rule_number = ?
     `)
-					.bind("comprehensive-13-1", match[1])
+					.bind("comprehensive-13-2", match[1])
 					.first();
 
 				if (!rule) {
@@ -114,7 +174,7 @@ export default {
     ORDER BY r.page_start, r.rule_number
     LIMIT 10
   `)
-				.bind("comprehensive-13-1", query)
+				.bind("comprehensive-13-2", query)
 				.all();
 
 			return Response.json({
@@ -130,77 +190,7 @@ export default {
 				return Response.json({ error: "Escribe entre 2 y 200 caracteres." }, { status: 400 });
 			}
 
-			const concepts = expandConcepts(query);
-			const terms = concepts.flat();
-			const phrases = getDefinitionPhrases(concepts);
-
-			if (terms.length === 0) {
-				return Response.json({
-					query,
-					terms,
-					provisional: true,
-					results: [],
-					context: "",
-					sources: [],
-				});
-			}
-
-			const scoreExpression = concepts
-				.map((group) => {
-					const conditions = group.map(() => "instr(lower(r.text), lower(?)) > 0").join(" OR ");
-					return `CASE WHEN (${conditions}) THEN 1 ELSE 0 END`;
-				})
-				.join(" + ");
-
-			const frequencyExpression = terms
-				.map(
-					(term) =>
-						`((length(lower(r.text)) - length(replace(lower(r.text), lower(?), ''))) / ${term.length})`,
-				)
-				.join(" + ");
-
-			const definitionExpression =
-				phrases.length > 0
-					? `CASE WHEN (${phrases.map(() => "instr(lower(r.text), lower(?)) > 0").join(" OR ")}) THEN 1 ELSE 0 END`
-					: "0";
-
-			const result = await env.DB.prepare(`
-    WITH scored AS (
-      SELECT
-        d.id AS documentId,
-        d.title,
-        r.rule_number AS ruleNumber,
-        r.page_start AS pageStart,
-        r.page_end AS pageEnd,
-        r.text,
-        r.review_status AS reviewStatus,
-        d.version,
-        (${scoreExpression}) AS score,
-        (${frequencyExpression}) AS frequency,
-        (${definitionExpression}) AS definitionMatch
-      FROM rules r
-      JOIN documents d ON d.id = r.document_id
-      WHERE r.document_id = ?
-    )
-    SELECT *
-    FROM scored
-    WHERE score > 0
-    ORDER BY definitionMatch DESC, score DESC, frequency DESC, pageStart, ruleNumber
-    LIMIT 10
-  `)
-				.bind(...terms, ...terms, ...phrases, "comprehensive-13-1")
-				.all<RuleSource>();
-
-			const { context, sources } = buildRuleContext(result.results);
-
-			return Response.json({
-				query,
-				terms,
-				provisional: true,
-				results: result.results,
-				context,
-				sources,
-			});
+			return Response.json(await searchRules(env.DB, query));
 		}
 		return new Response(`Hello ${env.WORLD}!`);
 	},

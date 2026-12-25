@@ -9,6 +9,7 @@ SEED_FILES = {
     "comprehensive-13-0": "0002_comprehensive_13_0.sql",
     "abc-1-8": "0003_abc_1_8.sql",
     "floor-5-2": "0004_floor_5_2.sql",
+    "comprehensive-13-2": "0008_comprehensive_13_2.sql",
 }
 
 
@@ -54,6 +55,9 @@ def main():
         + ", ".join(sql_value(value) for value in values)
         + ");"
     ]
+
+    if document_id == "comprehensive-13-2":
+        sql.insert(0, "UPDATE documents SET status = 'historical' WHERE id = 'comprehensive-13-1';")
 
     for chunk in corpus["chunks"]:
         values = [

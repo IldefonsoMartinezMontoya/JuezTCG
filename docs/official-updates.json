@@ -1,0 +1,46 @@
+[
+  {
+    "id": "errata-isd1-001",
+    "label": "Errata ISD1-001",
+    "title": "Rules Update: Floor Rules, ABC Rules and Errata",
+    "publishedOn": "2026-12-23",
+    "effectiveDate": null,
+    "url": "https://fowtcg.com/news/rules-update-floor-rules-abc-errata/",
+    "keywords": ["ISD1-001", "Spirit Whisperer, Tiger Lily"],
+    "formats": [],
+    "summary": "La errata de Spirit Whisperer, Tiger Lily modifica la habilidad relacionada con un resonador propio descansado que se infusiona y sus habilidades [Enter]. Consulta el texto corregido del anuncio para resolver la interacción."
+  },
+  {
+    "id": "errata-nev-037",
+    "label": "Errata NEV-037",
+    "title": "Rules Update: Floor Rules, ABC Rules and Errata",
+    "publishedOn": "2026-12-23",
+    "effectiveDate": null,
+    "url": "https://fowtcg.com/news/rules-update-floor-rules-abc-errata/",
+    "keywords": ["NEV-037", "Gem Collector Mermaid"],
+    "formats": [],
+    "summary": "La errata de Gem Collector Mermaid aclara la producción de voluntad según la gema desterrada y la condición de coste pagado. Consulta el texto corregido del anuncio."
+  },
+  {
+    "id": "errata-abc-sd12-002",
+    "label": "Errata ABC-SD12-002",
+    "title": "Rules Update: Floor Rules, ABC Rules and Errata",
+    "publishedOn": "2026-12-23",
+    "effectiveDate": null,
+    "url": "https://fowtcg.com/news/rules-update-floor-rules-abc-errata/",
+    "keywords": ["ABC-SD12-002", "Zehn’s Gears Titan", "Zehn's Gears Titan"],
+    "formats": [],
+    "summary": "La raza corregida de Zehn’s Gears Titan, Einsberg es Gears, Machine."
+  },
+  {
+    "id": "energize-2026-12-24",
+    "label": "1119.2–1119.3 (actualización)",
+    "title": "Rules Update: Paradoxical Energize",
+    "publishedOn": "2026-12-24",
+    "effectiveDate": "2026-12-25",
+    "url": "https://fowtcg.com/news/rules-update-paradoxical-energize/",
+    "keywords": ["energize"],
+    "formats": ["Origin", "Wanderer", "Paradox", "Cluster", "Sealed"],
+    "summary": "La actualización de Energize distingue Origin/Wanderer de Paradox/Cluster/Sealed cuando la habilidad no está impresa. En ABC se aplica la regla específica del formato. Para otros formatos consulta el anuncio y solicita verificación."
+  }
+]

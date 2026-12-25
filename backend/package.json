@@ -5,6 +5,8 @@
 	"scripts": {
 		"dev": "cf dev",
 		"build": "cf build",
+		"build:app": "vp build --config vite.app.config.ts",
+		"dev:app": "vp dev --config vite.app.config.ts",
 		"deploy": "cf deploy",
 		"check": "cf workers types && vp check",
 		"format": "vp fmt",

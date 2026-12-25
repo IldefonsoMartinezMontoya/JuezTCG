@@ -1,7 +1,9 @@
 :root {
-  font-family: Arial, sans-serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   color: #f1f1f5;
   background: #101018;
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
 }
 
 * {
@@ -10,10 +12,18 @@
 
 body {
   margin: 0;
-  min-width: 320px;
+  min-width: 280px;
+  min-height: 100vh;
 }
 
 button,
-textarea {
+textarea,
+select,
+input {
   font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid #c6b5ff;
+  outline-offset: 3px;
 }

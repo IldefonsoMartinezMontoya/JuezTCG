@@ -7,6 +7,10 @@ export type RuleSource = {
 	pageEnd: number;
 	text: string;
 	reviewStatus: string;
+	kind?: "rule" | "page" | "notice";
+	scope?: string;
+	sourceUrl?: string;
+	effectiveDate?: string;
 };
 
 export function buildRuleContext(rules: Array<RuleSource>) {
@@ -23,7 +27,18 @@ export function buildRuleContext(rules: Array<RuleSource>) {
 		seen.add(key);
 
 		sources.push({
-			...rule,
+			documentId: rule.documentId,
+			title: rule.title,
+			version: rule.version,
+			ruleNumber: rule.ruleNumber,
+			pageStart: rule.pageStart,
+			pageEnd: rule.pageEnd,
+			text: rule.text,
+			reviewStatus: rule.reviewStatus,
+			...(rule.kind ? { kind: rule.kind } : null),
+			...(rule.scope ? { scope: rule.scope } : null),
+			...(rule.sourceUrl ? { sourceUrl: rule.sourceUrl } : null),
+			...(rule.effectiveDate ? { effectiveDate: rule.effectiveDate } : null),
 			reference: `R${sources.length + 1}`,
 		});
 
@@ -41,6 +56,11 @@ export function buildRuleContext(rules: Array<RuleSource>) {
 				`Regla: ${source.ruleNumber}\n` +
 				`Páginas: ${source.pageStart}-${source.pageEnd}\n` +
 				`Estado: ${source.reviewStatus}\n` +
+				(source.scope ? `Ámbito: ${source.scope}\n` : "") +
+				(source.effectiveDate ? `Vigencia: ${source.effectiveDate}\n` : "") +
+				(source.kind === "notice"
+					? "Tipo: resumen de aviso oficial; verificar texto original.\n"
+					: "") +
 				`Texto: ${source.text}`,
 		)
 		.join("\n\n");
