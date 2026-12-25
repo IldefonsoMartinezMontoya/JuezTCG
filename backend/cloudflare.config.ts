@@ -18,8 +18,8 @@ export default defineConfig(({ mode }) => ({
 				? { AI: bindings.ai({ dev: { remote: true } }) }
 				: null),
 			DB: bindings.d1({
-				id: "87b36438-2583-424d-a214-5764522e9cb0",
-				name: "fow-judge-local",
+    			id: "5f6a5e9c-04f2-4f55-9657-4c06b6061871",
+    			name: "fow-judge-production",
 			}),
 		},
 	},
